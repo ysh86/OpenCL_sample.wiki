@@ -1,0 +1,17 @@
+Welcome to the OpenCL_sample wiki!
+
+# Result
+
+| CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] | VRAM [GB/s] | PCIe [GB/s] |
+|---------|----|--------------|---------------|-------------|-------------|
+| NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) |  | | |
+| NVIDIA GeForce GT 1030 | Win 10 | 1.2 (???.??) | 1200 | 40 | 1.5 |
+| Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 680 | 18-19 | - |
+| Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 | 12 | - |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) |  | | - |
+| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.0.0.2567) |  | | |
+
+# details
+
+* GFLOPS
+    * mad(): 1000 / [msec] * 4[float] * 2[flops] * (64 * 16)[mad num] * 1024[width] * (1024 * 2)[height]
