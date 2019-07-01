@@ -2,6 +2,7 @@ Welcome to the OpenCL_sample wiki!
 
 # Result
 
+## OpenCL 1.2
 | CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] | VRAM [GB/s] | PCIe [GB/s] |
 |---------|----|--------------|---------------|-------------|-------------|
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) |  | | |
