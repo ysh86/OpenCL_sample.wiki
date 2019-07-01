@@ -14,5 +14,5 @@ Welcome to the OpenCL_sample wiki!
 
 # details
 
-* GFLOPS
-    * mad(): 1000 / [msec] * 4[float] * 2[flops] * (64 * 16)[mad num] * 1024[width] * (1024 * 2)[height]
+* GFLOPS mad(): 1000 / x[msec] * 4[float] * 2[flops] * (64 * 16)[mad num] * 1024[width] * (1024 * 2)[height]
+* bandwidth: 1000 / x[msec] * 4[bytes/uint] * 1024[width] * (1024 * 2)[height] * 3[planes]
