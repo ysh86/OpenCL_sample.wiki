@@ -11,7 +11,7 @@ Welcome to the OpenCL_sample wiki!
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 680 | 18-19 | - |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 | 12 | - |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 375 | 20 | - |
-| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 198 | 16 | - |
+| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 198??? | 16 | - |
 
 # details
 
