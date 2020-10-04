@@ -12,7 +12,7 @@ Welcome to the OpenCL_sample wiki!
 | Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | macOS | 1.2(Dec  1 2019 20:38:37) | 744 (23.1) | 30 | - |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 680 (N/A) | 18-19 | - |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 (N/A) | 12 | - |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | 367 (46.8) | 22 | - |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | 370 (46.4) | 22 | - |
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 199 (86.3) no FMA | 19 | - |
 | Intel HD Graphics 4000 (Ivy Bridge Gen7) | Win 10 | 1.2 (10.18.10.4358) | float4:158(109), float:233(18.4) | 17.7, 100:21-25 | - |
 | Intel Core i7-3770T (Ivy Bridge) | Win 10 | 1.2 (3.0.1.10891) | 82 (210) no FMA | 14, 100:15.7 | - |
