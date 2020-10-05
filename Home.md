@@ -33,8 +33,9 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
 | NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  | |
 | AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   | |
-| Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
+| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 883.2 | 34.1| -    | 103.6 | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
+| Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 | DDR4 34.1[GB/s] |
 | Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 | DDR4 34.1[GB/s] |
 
@@ -99,12 +100,12 @@ Baffin LE (Polaris 12, GCN 1.3 4th gen)
 ### ratio = flops:bandwidth
 * Global 1408[GFLOPS] : 96/4[Gfloat/s] = 59[flops/float fetch]
 
-MacBook Pro (Retina, 13-inch, Late 2013)
------------------------------------------------
-* CPU: Haswell i5-4258U 2C4T @ 2.4GHz(2.9GHz), 25.6[GB/s]
-* GPU: Iris Graphics 5100 gen7.5
-    * 40[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10GHz = 704[GFLOPS]
-    * 704[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 110 [flops/float]
+MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)
+------------------------------------------------
+* CPU: Coffee Lake i5-8257U 4C8T @ 1.4GHz(3.9GHz), 34.1[GB/s]
+* GPU: Iris Plus Graphics 645 gen9
+    * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.15 GHz = 883.2[GFLOPS]
+    * 883.2[GFLOPS] / (34.1[GB/s] / sizeof(float)) = 103.6 [flops/float]
 
 MacBook Pro (Retina, 13-inch, Early 2015)
 ------------------------------------------------
@@ -112,6 +113,13 @@ MacBook Pro (Retina, 13-inch, Early 2015)
 * GPU: Iris Graphics 6100 gen8
     * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10 GHz = 844.8[GFLOPS]
     * 844.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 132 [flops/float]
+
+MacBook Pro (Retina, 13-inch, Late 2013)
+-----------------------------------------------
+* CPU: Haswell i5-4258U 2C4T @ 2.4GHz(2.9GHz), 25.6[GB/s]
+* GPU: Iris Graphics 5100 gen7.5
+    * 40[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10GHz = 704[GFLOPS]
+    * 704[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 110 [flops/float]
 
 Desktop (2017/1)
 ---------------------------------------------------
