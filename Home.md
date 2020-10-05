@@ -31,6 +31,7 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce RTX 2060 Super             | 6397 (7181) | 448 | -    | 57   | |
 | NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   | |
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
+| NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  | |
 | AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
@@ -74,6 +75,17 @@ Pascal CC6.1 (GP108-300)
 * Global 64[bit] * 3.003[GHz] * 2[DDR] = 48[GB/s]
 ### ratio = flops:bandwidth
 * Global 972[GFLOPS] : 48/4[Gfloat/s] = 81[flops/float fetch]
+
+MSI GT 710 2GD3H LP (about 1/12)
+------------------------------
+Kepler CC3.5 (GK208)
+
+### GFLOPS
+* 192[cores] * 0.954[GHz] * 2[flops/clock] = 0.3663[TFLOPS]
+### memory
+* Global 64[bit] * 0.800[GHz] * 2[DDR] = 12.8[GB/s]
+### ratio = flops:bandwidth
+* 366.3[GFLOPS] / (12.8[GB/s] / sizeof(float)) = 114[flops/float]
 
 RD-RX550-E2GB/OC
 ----------------------------
@@ -125,7 +137,3 @@ Desktop Sub (2013)
     * 268.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 42.0[flops/float]
     * 16[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=128) * 2[OPs(MAD)/clock] * 1.15 GHz = 294.4[GFLOPS]
     * 294.4[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 46.0[flops/float]
-* GPU: MSI GT 710 2GD3H LP, Kepler GK208 CC3.5 (about 1/12)
-    * 192[cores] * 0.954[GHz] * 2[flops/clock] = 0.3663[TFLOPS]
-    * Global 64[bit] * 0.800[GHz] * 2[DDR] = 12.8[GB/s]
-    * 366.3[GFLOPS] / (12.8[GB/s] / sizeof(float)) = 114[flops/float]
