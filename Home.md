@@ -145,3 +145,12 @@ Desktop Sub (2013)
     * 268.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 42.0[flops/float]
     * 16[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=128) * 2[OPs(MAD)/clock] * 1.15 GHz = 294.4[GFLOPS]
     * 294.4[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 46.0[flops/float]
+
+Google Pixel (2016)
+---------------------------------------------------
+Qualcomm Snapdragon 821
+* CPU: Kryo 2×2.15[GHz] + 2×1.6[GHz], LPDDR4 64bit 1866[MHz] = 29.8[GB/s]
+* GPU: Adreno 530
+    * 256[ALUs] * 2[OPs(MAD)/clock] * 0.51[GHz] = 261.1[GFLOPS]
+    * 256[ALUs] * 2[OPs(MAD)/clock] * 0.65[GHz] = 332.8[GFLOPS]
+    * 332.8[GFLOPS] / (29.8[GB/s] / sizeof(float)) = 45[flops/float]
