@@ -36,8 +36,8 @@ Welcome to the OpenCL_sample wiki!
 | Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 883.2 | 34.1| -    | 103.6 | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
-| Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 | DDR4 34.1[GB/s] |
-| Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 | DDR4 34.1[GB/s] |
+| Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
+| Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
 
 ELSA GeForce RTX 2060 Super S.A.C
 ------------------------------------
