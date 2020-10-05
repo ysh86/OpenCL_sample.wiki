@@ -33,7 +33,7 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   |30 | |
 | NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  |19 | |
 | AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   |50? | |
-| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 883.2 | 34.1| -    | 103.6 |15 | |
+| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 806.4 | 34.1| -    | 94.6 |15 | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  |28 | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  |28 | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
@@ -104,8 +104,8 @@ MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)
 ------------------------------------------------
 * CPU: Coffee Lake i5-8257U 4C8T @ 1.4GHz(3.9GHz), 34.1[GB/s]
 * GPU: Iris Plus Graphics 645 gen9
-    * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.15 GHz = 883.2[GFLOPS]
-    * 883.2[GFLOPS] / (34.1[GB/s] / sizeof(float)) = 103.6 [flops/float]
+    * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.05 GHz = 806.4[GFLOPS]
+    * 806.4[GFLOPS] / (34.1[GB/s] / sizeof(float)) = 94.6 [flops/float]
 
 MacBook Pro (Retina, 13-inch, Early 2015)
 ------------------------------------------------
