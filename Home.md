@@ -26,18 +26,18 @@ Welcome to the OpenCL_sample wiki!
 
 # GPU specs
 
-| GPU | GFLOPS (boost) | VRAM GB/s | Shared GB/s | [flops/fetch] | memo |
-|-----|----------------|-----------|-------------|---------------|------|
-| NVIDIA GeForce RTX 2060 Super             | 6397 (7181) | 448 | -    | 57   | |
-| NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   | |
-| NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
-| NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  | |
-| AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   | |
-| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 883.2 | 34.1| -    | 103.6 | |
-| Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
-| Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
-| Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
-| Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
+| GPU | GFLOPS (boost) | VRAM GB/s | Shared GB/s | [flops/fetch] | TDP [W]| memo |
+|-----|----------------|-----------|-------------|---------------|------|-----|
+| NVIDIA GeForce RTX 2060 Super             | 6397 (7181) | 448 | -    | 57   |175 | |
+| NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   |120 | |
+| NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   |30 | |
+| NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  |19 | |
+| AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   |50? | |
+| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 883.2 | 34.1| -    | 103.6 |15 | |
+| Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  |28 | |
+| Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  |28 | |
+| Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
+| Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
 
 ELSA GeForce RTX 2060 Super S.A.C
 ------------------------------------
@@ -65,7 +65,7 @@ Pascal CC6.1
 * Global 3983[GFLOPS] : 192/4[Gfloat/s] = 83[flops/float fetch]
 * Shared 3983[GFLOPS] : 1992/4[Gfloat/s] = 8[flops/float fetch]
 
-MSI GT 1030 (just 1/4)
+MSI GT 1030 2G LP OC (just 1/4)
 ----------------------------
 Pascal CC6.1 (GP108-300)
 
