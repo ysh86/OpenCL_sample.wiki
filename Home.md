@@ -16,7 +16,7 @@ Welcome to the OpenCL_sample wiki!
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | 370 (46.4) | 22 | - | 92 | 86 |
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 199 (86.3) no FMA | 19 | - | 49 (43) | 74 |
 
-## OpenCL 1.2
+## OpenCL 1.2 (experimental)
 | CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel HD Graphics 4000 (Ivy Bridge Gen7) | Win 10 | 1.2 (10.18.10.4358) | float4:158(109), float:233(18.4) | 17.7, 100:21-25 | - | 87 (79) | 90 |
@@ -137,6 +137,7 @@ Desktop (2017/1)
     * 403.2[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 63.0[flops/float]
 
 ------------------------------------------------------------
+(experimental)
 
 Desktop Sub (2013)
 ---------------------------------------------------
