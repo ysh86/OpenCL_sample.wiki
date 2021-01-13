@@ -42,7 +42,8 @@ Welcome to the OpenCL_sample wiki!
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  |28 | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  |28 | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
-| Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
+| Intel Core i5-6500 (Skylake)              | 409.6 (460.8) | 25.6 | - | 63.0 |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
+| AMD Ryzen 5 5600X (Zen 3)                 | 710.4 (883.2) | 51.2 | - | 55.5 |65 | |
 
 ELSA GeForce RTX 2060 Super S.A.C
 ------------------------------------
@@ -135,6 +136,13 @@ Desktop (2017/1)
 * GPU: HD Graphics 530 gen9 (SIMT scalar)
     * 24[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=192) * 2[OPs(MAD)/clock] * 1.05 GHz = 403.2[GFLOPS]
     * 403.2[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 63.0[flops/float]
+
+Desktop (2021/1)
+---------------------------------------------------
+* CPU: Zen3 Ryzen 5 5600X 6C12T @ 3.7GHz(4.6GHz), 51.2[GB/s]
+    * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 3.7 GHz = 710.4[GFLOPS]
+    * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 4.6 GHz = 883.2[GFLOPS]
+    * 710.4[GFLOPS] / (51.2[GB/s] / sizeof(float)) = 55.5[flops/float]
 
 ------------------------------------------------------------
 (experimental)
