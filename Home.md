@@ -47,7 +47,6 @@ Welcome to the OpenCL_sample wiki!
 ELSA GeForce RTX 2060 Super S.A.C
 ------------------------------------
 Turing CC7.5
-175W
 
 ### GFLOPS
 * 2176[cores] * 1.470[GHz] * 2[flops/clock] = 6.397[TFLOPS]
@@ -60,7 +59,6 @@ Turing CC7.5
 ZOTAC 1060 AMP
 ------------------------------------
 Pascal CC6.1
-120W
 
 ### GFLOPS
 * 1280[cores] * 1.556[GHz] * 2[flops/clock] = 3.983[TFLOPS]
@@ -75,7 +73,6 @@ Pascal CC6.1
 MSI GT 1030 2G LP OC (just 1/4)
 ----------------------------
 Pascal CC6.1 (GP108-300)
-30W
 
 ### GFLOPS
 * 384[cores] * 1.265[GHz] * 2[flops/clock] = 0.972[TFLOPS]
@@ -88,7 +85,6 @@ Pascal CC6.1 (GP108-300)
 MSI GT 710 2GD3H LP (about 1/12)
 ------------------------------
 Kepler CC3.5 (GK208)
-19W
 
 ### GFLOPS
 * 192[cores] * 0.954[GHz] * 2[flops/clock] = 0.3663[TFLOPS]
@@ -100,7 +96,6 @@ Kepler CC3.5 (GK208)
 RD-RX550-E2GB/OC
 ----------------------------
 Baffin LE (Polaris 12, GCN 1.3 4th gen)
-50W
 
 ### GFLOPS
 * 640[cores] * 1.100[GHz] * 2[flops/clock] = 1.408[TFLOPS]
