@@ -10,7 +10,7 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 1030 | Win 10 | 1.2 (399.24) | 1073(16.0), 1000:1210(14.2) | 40 | 1.5 | 110 (92) | 83 |
 | NVIDIA GeForce GT 710 | Win 10 | 1.2 (399.24) | 254(67.6) | 10 | ? | 69 | 78 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
-| Intel UHD Graphics 610 (Comet Lake Gen9) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25.0 | - | 98 | 49 |
+| Intel UHD Graphics 610 (Comet Lake Gen9) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25 | - | 98 | 49 |
 | Intel Iris Plus Graphics 645 (Coffee Lake Gen9)| macOS | 1.2 (Jul  6 2020 11:56:19) | 744 (23.1) | 30 | - | 92 | 88 |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | 374 (45.9) | 22 | - | 93 | 86 |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 (N/A) | 12 | - | 75 | 47 |
