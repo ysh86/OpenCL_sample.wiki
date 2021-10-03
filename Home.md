@@ -139,7 +139,7 @@ Desktop (2021/1)
 Desktop (2021/10)
 ---------------------------------------------------
 * CPU: Comet Lake Celeron G5905 2C2T @ 3.50GHz, 51.2[GB/s]
-    * 2[cores] * 2[ports] * (128 / 32)[SSE2] * 2[OPs(FMA)/clock] * 3.5 GHz = 112.0[GFLOPS]
+    * 2[cores] * 2[ports] * (128 / 32)[SSE2] * 1[OPs/clock] * 3.5 GHz = 56.0[GFLOPS]
 * GPU: UHD Graphics 610 gen9 (SIMT scalar)
     * 12[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=96) * 2[OPs(MAD)/clock] * 1.05 GHz = 201.6[GFLOPS]
     * 201.6[GFLOPS] / (51.2[GB/s] / sizeof(float)) = 15.75[flops/float]
