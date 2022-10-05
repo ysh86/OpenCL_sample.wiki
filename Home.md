@@ -10,7 +10,7 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 1030 | Win 10 | 1.2 (399.24) | 1073(16.0), 1000:1210(14.2) | 40 | 1.5 | 110 (92) | 83 |
 | NVIDIA GeForce GT 710 | Win 10 | 1.2 (399.24) | 254(67.6) | 10 | ? | 69 | 78 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
-| Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9805) | 393 (43.7) | 43.0 | - | 79 | 84 |
+| Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9805) | 393 (43.7) | 43 | - | 79 | 84 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25 | - | 98 | 49 |
 | Intel Iris Plus Graphics 645 (Coffee Lake Gen9.5)| macOS | 1.2 (Jul  6 2020 11:56:19) | 744 (23.1) | 30 | - | 92 | 88 |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | 374 (45.9) | 22 | - | 93 | 86 |
@@ -48,6 +48,7 @@ Welcome to the OpenCL_sample wiki!
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  |28 | |
 | Intel Core i5-6500 (Skylake)              | 409.6 (460.8) | 25.6 | - | 64   |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
 | AMD Ryzen 5 5600X (Zen 3)                 | 710.4 (883.2) | 51.2 | - | 55.5 |65 | |
+| Intel Core i5-11400 (Rocket Lake-S)       | 499.2 (806.4) | 51.2 | - | 39.0 |65 | |
 
 ELSA GeForce RTX 2060 Super S.A.C
 ------------------------------------
@@ -133,9 +134,9 @@ MacBook Pro (Retina, 13-inch, Late 2013)
 
 Desktop (2022/10)
 ---------------------------------------------------
-* CPU: Rocket Lake-S i5-11400 6C12T @ 2.60GHz(4.40GHz), 51.2[GB/s]
+* CPU: Rocket Lake-S i5-11400 6C12T @ 2.60GHz(4.20-4.40GHz), 51.2[GB/s]
     * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 2.6 GHz = 499.2[GFLOPS]
-    * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 4.4 GHz = 844.8[GFLOPS]
+    * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 4.2 GHz = 806.4[GFLOPS]
     * 499.2[GFLOPS] / (51.2[GB/s] / sizeof(float)) = 39.0[flops/float]
 * GPU: UHD Graphics 730 gen12 (Xe SIMT scalar)
     * 24[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=192) * 2[OPs(MAD)/clock] * 1.30 GHz = 499.2[GFLOPS]
