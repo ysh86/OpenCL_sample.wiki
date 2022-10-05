@@ -10,8 +10,9 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 1030 | Win 10 | 1.2 (399.24) | 1073(16.0), 1000:1210(14.2) | 40 | 1.5 | 110 (92) | 83 |
 | NVIDIA GeForce GT 710 | Win 10 | 1.2 (399.24) | 254(67.6) | 10 | ? | 69 | 78 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
-| Intel UHD Graphics 610 (Comet Lake Gen9) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25 | - | 98 | 49 |
-| Intel Iris Plus Graphics 645 (Coffee Lake Gen9)| macOS | 1.2 (Jul  6 2020 11:56:19) | 744 (23.1) | 30 | - | 92 | 88 |
+| Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25 | - | 98 | 49 |
+| Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25 | - | 98 | 49 |
+| Intel Iris Plus Graphics 645 (Coffee Lake Gen9.5)| macOS | 1.2 (Jul  6 2020 11:56:19) | 744 (23.1) | 30 | - | 92 | 88 |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | 374 (45.9) | 22 | - | 93 | 86 |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 (N/A) | 12 | - | 75 | 47 |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 680 (N/A) | 18-19 | - | 97 | 72 |
@@ -39,8 +40,9 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   |30 | |
 | NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  |19 | |
 | AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   |50? | |
-| Intel UHD Graphics 610 (Comet Lake Gen9)  | 201.6       | 51.2| -    | 15.75|58 | DDR4-3200 (実効帯域は半分かもしれない) |
-| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | 806.4 | 34.1| -    | 94.6 |15 | |
+| Intel UHD Graphics 730 (Rocket Lake Gen12)  | 499.2       | 51.2| -    | 39 |65 | DDR4-3200 |
+| Intel UHD Graphics 610 (Comet Lake Gen9.5)  | 201.6       | 51.2| -    | 15.75|58 | DDR4-3200 (実効帯域は半分かもしれない) |
+| Intel Iris Plus Graphics 645 (Coffee Lake Gen9.5) | 806.4 | 34.1| -    | 94.6 |15 | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 63   |65 | DDR3 25.6[GB/s], DDR4 34.1[GB/s] |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  |28 | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  |28 | |
@@ -111,7 +113,7 @@ Baffin LE (Polaris 12, GCN 1.3 4th gen)
 MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)
 ------------------------------------------------
 * CPU: Coffee Lake i5-8257U 4C8T @ 1.4GHz(3.9GHz), 34.1[GB/s]
-* GPU: Iris Plus Graphics 645 gen9
+* GPU: Iris Plus Graphics 645 gen9.5
     * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.05 GHz = 806.4[GFLOPS]
     * 806.4[GFLOPS] / (34.1[GB/s] / sizeof(float)) = 94.6 [flops/float]
 
@@ -129,6 +131,16 @@ MacBook Pro (Retina, 13-inch, Late 2013)
     * 40[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10GHz = 704[GFLOPS]
     * 704[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 110 [flops/float]
 
+Desktop (2022/10)
+---------------------------------------------------
+* CPU: Rocket Lake-S i5-11400 6C12T @ 2.60GHz(4.40GHz), 51.2[GB/s]
+    * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 2.6 GHz = 499.2[GFLOPS]
+    * 6[cores] * 2[ports] * (256 / 32)[AVX2] * 2[OPs(FMA)/clock] * 4.4 GHz = 844.8[GFLOPS]
+    * 499.2[GFLOPS] / (51.2[GB/s] / sizeof(float)) = 39.0[flops/float]
+* GPU: UHD Graphics 730 gen12 (Xe SIMT scalar)
+    * 24[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=192) * 2[OPs(MAD)/clock] * 1.30 GHz = 499.2[GFLOPS]
+    * 499.2[GFLOPS] / (51.2[GB/s] / sizeof(float)) = 39.0[flops/float]
+
 Desktop (2021/1)
 ---------------------------------------------------
 * CPU: Zen3 Ryzen 5 5600X 6C12T @ 3.7GHz(4.6GHz), 51.2[GB/s]
@@ -140,7 +152,7 @@ Desktop (2021/10)
 ---------------------------------------------------
 * CPU: Comet Lake Celeron G5905 2C2T @ 3.50GHz, 51.2[GB/s]
     * 2[cores] * 2[ports] * (128 / 32)[SSE2] * 1[OPs/clock] * 3.5 GHz = 56.0[GFLOPS]
-* GPU: UHD Graphics 610 gen9 (SIMT scalar)
+* GPU: UHD Graphics 610 gen9.5 (SIMT scalar)
     * 12[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=96) * 2[OPs(MAD)/clock] * 1.05 GHz = 201.6[GFLOPS]
     * 201.6[GFLOPS] / (51.2[GB/s] / sizeof(float)) = 15.75[flops/float]
 
