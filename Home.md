@@ -5,6 +5,7 @@ Welcome to the OpenCL_sample wiki!
 ## OpenCL 1.2/3.0
 | CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
+| NVIDIA GeForce RTX 2060 Super | Win 11 24H2 | 3.0 (CUDA 576.52) | 6339 (2.71) | 364 | ? | 99 (88) | 81 |
 | NVIDIA GeForce RTX 2060 Super | Win 10 | 1.2 (456.55) | 6339 (2.71) | 364 | ? | 99 (88) | 81 |
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (399.24) | 3506 (N/A) | 150 | ? | 88 (77) | 78 |
 | NVIDIA GeForce GT 1030 | Win 10 | 1.2 (399.24) | 1073(16.0), 1000:1210(14.2) | 40 | 1.5 | 110 (92) | 83 |
