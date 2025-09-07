@@ -3,7 +3,7 @@ Welcome to the OpenCL_sample wiki!
 # Result
 
 ## OpenCL 1.2/3.0
-| CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+| dGPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | NVIDIA GeForce RTX 2060 Super | Win 11 24H2 | 3.0 (CUDA 576.52) | 6339 (2.71) | 364 | ? | 99 (88) | 81 |
 | NVIDIA GeForce RTX 2060 Super | Win 10 | 1.2 (456.55) | 6339 (2.71) | 364 | ? | 99 (88) | 81 |
@@ -12,6 +12,9 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GT 710 | Win 10 | 1.2 (399.24) | 254(67.6) | 10 | ? | 69 | 78 |
 | AMD Radeon RX 550 640SP | Win 11 24H2 | 2.1 (3444.0) | 1370 (12.5) | 86 | ? | 97 (90) | 89 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
+
+| iGPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+|---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 3.0 (NEO 31.0.101.5334) | 393 (43.7) | 47 | - | 79 | 92 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9805) | 393 (43.7) | 43 | - | 79 | 84 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 3.0 (NEO 30.0.100.9922) | 197 (87.0) | 25 | - | 98 | 49 |
@@ -19,6 +22,9 @@ Welcome to the OpenCL_sample wiki!
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | 374 (45.9) | 22 | - | 93 | 86 |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 (N/A) | 12 | - | 75 | 47 |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 680 (N/A) | 18-19 | - | 97 | 72 |
+
+| CPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+|---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 199 (86.3) no FMA | 19 | - | 49 (43) | 74 |
 
 ## OpenCL 1.2 (experimental)
