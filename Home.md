@@ -2,7 +2,7 @@ Welcome to the OpenCL_sample wiki!
 
 # Result
 
-## OpenCL 1.2
+## OpenCL 1.2/3.0
 | CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | NVIDIA GeForce RTX 2060 Super | Win 10 | 1.2 (456.55) | 6339 (2.71) | 364 | ? | 99 (88) | 81 |
