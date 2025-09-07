@@ -10,7 +10,7 @@ Welcome to the OpenCL_sample wiki!
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (399.24) | 3506 (N/A) | 150 | ? | 88 (77) | 78 |
 | NVIDIA GeForce GT 1030 | Win 10 | 1.2 (399.24) | 1073(16.0), 1000:1210(14.2) | 40 | 1.5 | 110 (92) | 83 |
 | NVIDIA GeForce GT 710 | Win 10 | 1.2 (399.24) | 254(67.6) | 10 | ? | 69 | 78 |
-| AMD Radeon RX 550 640SP | Win 11 24H2 | 2.1 (3444.0) | 1374 (12.5) | 86 | ? | 98 (90) | 89 |
+| AMD Radeon RX 550 640SP | Win 11 24H2 | 2.1 (3444.0) | 1370 (12.5) | 86 | ? | 97 (90) | 89 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 3.0 (NEO 31.0.101.5334) | 393 (43.7) | 46 | - | 79 | 89 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9805) | 393 (43.7) | 43 | - | 79 | 84 |
