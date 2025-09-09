@@ -1,5 +1,10 @@
 Welcome to the OpenCL_sample wiki!
 
+# Benchmark
+
+* GFLOPS mad(): 1000 / x[msec] * 4[float] * 2[flops] * (64 * 16)[mad num] * 1024[width] * (1024 * 2)[height]
+* bandwidth: 1000 / x[msec] * 4[bytes/uint] * 1024[width] * (1024 * 2)[height] * 3[planes]
+
 # Result
 
 ## OpenCL 1.2/3.0
@@ -33,11 +38,6 @@ Welcome to the OpenCL_sample wiki!
 | Intel HD Graphics 4000 (Ivy Bridge Gen7) | Win 10 | 1.2 (10.18.10.4358) | float4:158(109), float:233(18.4) | 17.7, 100:21-25 | - | 87 (79) | 90 |
 | Intel Core i7-3770T (Ivy Bridge) | Win 10 | 1.2 (3.0.1.10891) | 82 (210) no FMA | 14, 100:15.7 | - | 41 (35) | 61 |
 | QUALCOMM Adreno 530 | Android 10 | 2.0 (Date: 04/09/19) | 166 (103) | 16.8 | - | 64 (50) | 56 |
-
-# details
-
-* GFLOPS mad(): 1000 / x[msec] * 4[float] * 2[flops] * (64 * 16)[mad num] * 1024[width] * (1024 * 2)[height]
-* bandwidth: 1000 / x[msec] * 4[bytes/uint] * 1024[width] * (1024 * 2)[height] * 3[planes]
 
 
 # GPU specs
