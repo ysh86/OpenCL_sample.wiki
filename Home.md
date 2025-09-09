@@ -18,7 +18,7 @@ Welcome to the OpenCL_sample wiki!
 | AMD Radeon RX 550 640SP | Win 11 24H2 | 2.1 (3444.0) | 1370 (12.5) | 86 | ? | 97 (90) | 89 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
 
-| iGPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+| iGPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 3.0 (NEO 31.0.101.5334) | 393 (43.7) | 47 | - | 79 | 92 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9805) | 393 (43.7) | 43 | - | 79 | 84 |
@@ -33,7 +33,7 @@ Welcome to the OpenCL_sample wiki!
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 199 (86.3) no FMA | 19 | - | 49 (43) | 74 |
 
 ## OpenCL 1.2 (experimental)
-| CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+| CPU/GPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel HD Graphics 4000 (Ivy Bridge Gen7) | Win 10 | 1.2 (10.18.10.4358) | float4:158(109), float:233(18.4) | 17.7, 100:21-25 | - | 87 (79) | 90 |
 | Intel Core i7-3770T (Ivy Bridge) | Win 10 | 1.2 (3.0.1.10891) | 82 (210) no FMA | 14, 100:15.7 | - | 41 (35) | 61 |
