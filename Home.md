@@ -18,7 +18,7 @@ Welcome to the OpenCL_sample wiki!
 | AMD Radeon RX 550 640SP | Win 11 24H2 | 2.1 (3444.0) | 1370 (12.5) | 86 | ? | 97 (90) | 89 |
 | AMD Radeon RX 550 640SP | Win 10 | 2.0 (2841.19) | 1363 (12.6) | 84 | ? | 97 (89) | 88 |
 
-| iGPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% (boost) | VRAM% |
+| iGPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 3.0 (NEO 31.0.101.5334) | 393 (43.7) | 47 | - | 79 | 92 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 3.0 (NEO 30.0.100.9805) | 393 (43.7) | 43 | - | 79 | 84 |
