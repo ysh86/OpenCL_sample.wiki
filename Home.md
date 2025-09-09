@@ -28,7 +28,7 @@ Welcome to the OpenCL_sample wiki!
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 636 (N/A) | 12 | - | 75 | 47 |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 680 (N/A) | 18-19 | - | 97 | 72 |
 
-| CPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+| CPU | OS | OCL (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 199 (86.3) no FMA | 19 | - | 49 (43) | 74 |
 
