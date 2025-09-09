@@ -44,11 +44,11 @@ Welcome to the OpenCL_sample wiki!
 
 | dGPU | GFLOPS (boost) | VRAM GB/s | Shared GB/s | [flops/fetch] | TDP [W]| memo |
 |-----|----------------|-----------|-------------|---------------|------|-----|
-| NVIDIA GeForce RTX 2060 Super             | 6397 (7181) | 448 | -    | 57   |175 | PCIe 3.0 x16: 15.75  |
-| NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   |120 | PCIe 3.0 x16: 15.75 |
-| NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   |30 | PCIe 3.0 x4: 3.94 |
+| NVIDIA GeForce RTX 2060 Super             | 6397 (7181) | 448 | -    | 57   |175 | PCIe 3.0 x16: 15.75[GB/s]  |
+| NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   |120 | PCIe 3.0 x16: 15.75[GB/s] |
+| NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   |30 | PCIe 3.0 x4: 3.94[GB/s] |
 | NVIDIA GeForce GT 710                     | 366.3       | 12.8| -    | 114  |19 | |
-| AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   |50? | PCIe 3.0 x8: 7.88 |
+| AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   |50? | PCIe 3.0 x8: 7.88[GB/s] |
 
 | iGPU | GFLOPS (boost) | VRAM GB/s | Shared GB/s | [flops/fetch] | TDP [W]| memo |
 |-----|----------------|-----------|-------------|---------------|------|-----|
